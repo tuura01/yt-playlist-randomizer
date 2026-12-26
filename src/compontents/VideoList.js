@@ -24,33 +24,12 @@ function VideoList ({ favorites, setFavorites, videoData, setVideoData, youtubeP
                                     key={index}
                                     onClick={(e) => updatePlayedVideo(index, e)}
                                     data-index={index}
-                                    style={{
-                                        backgroundColor:
-                                            index === videoData.index ||
-                                            index === searchedItem
-                                                ? 'lightyellow'
-                                                : 'lightgray',
-                                    }}
-                                    onMouseOver={(e) => {
-                                        if (
-                                            e.currentTarget.style
-                                                .backgroundColor !==
-                                            'lightyellow'
-                                        ) {
-                                            e.currentTarget.style.backgroundColor =
-                                                'white'
-                                        }
-                                    }}
-                                    onMouseLeave={(e) => {
-                                        if (
-                                            e.currentTarget.style
-                                                .backgroundColor !==
-                                            'lightyellow'
-                                        ) {
-                                            e.currentTarget.style.backgroundColor =
-                                                'lightgray'
-                                        }
-                                    }}
+                                    className={
+                                        index === videoData.index ||
+                                        index === searchedItem
+                                            ? 'current'
+                                            : ''
+                                    }
                                 >   
                                     <div id="itemContainer">
                                         <span>
