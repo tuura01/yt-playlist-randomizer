@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/yt-playlist-randomizer/static/css/main.e8af1439.css",
-    "main.js": "/yt-playlist-randomizer/static/js/main.58dd1986.js",
+    "main.css": "/yt-playlist-randomizer/static/css/main.ce572941.css",
+    "main.js": "/yt-playlist-randomizer/static/js/main.dfd4ccb2.js",
     "index.html": "/yt-playlist-randomizer/index.html",
-    "main.e8af1439.css.map": "/yt-playlist-randomizer/static/css/main.e8af1439.css.map",
-    "main.58dd1986.js.map": "/yt-playlist-randomizer/static/js/main.58dd1986.js.map"
+    "main.ce572941.css.map": "/yt-playlist-randomizer/static/css/main.ce572941.css.map",
+    "main.dfd4ccb2.js.map": "/yt-playlist-randomizer/static/js/main.dfd4ccb2.js.map"
   },
   "entrypoints": [
-    "static/css/main.e8af1439.css",
-    "static/js/main.58dd1986.js"
+    "static/css/main.ce572941.css",
+    "static/js/main.dfd4ccb2.js"
   ]
 }
