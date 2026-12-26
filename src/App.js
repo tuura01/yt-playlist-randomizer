@@ -8,6 +8,7 @@ import GetPlaylist from './compontents/GetPlaylist'
 import useVideoData from './hooks/useVideoData'
 import useInit from './hooks/Init'
 import useVideoControls from './hooks/useVideoControls'
+import useMediaKeys from './hooks/useMediaKeys'
 
 function App() {
 
@@ -41,6 +42,7 @@ function App() {
     const {handleReShuffle, handleUnShuffle} = useVideoData(playlist, favorites, setFavorites, setVideoData, videoData, youtubePlayer, setSearchedItem, videoListRef)
     const {init, handlePreviousSession} = useInit(playlistId, setVideoData, favorites, setFavorites, setLoading, loading, playlist, setPlaylist)
     const {handlePrev, handleNext, handleError} = useVideoControls(videoData, setVideoData, youtubePlayer, videoListRef, setSearchedItem);
+    const syncMediaKeys = useMediaKeys(youtubePlayer, handlePrev, handleNext, videoData.videoTitles?.[videoData.index])
 
 
     useEffect(() => {
@@ -75,6 +77,7 @@ function App() {
     }, []);
 
     const handleOnStateChange = (event) => {
+        syncMediaKeys(event.data)
         if (event.data === 0) {
             handleNext()
         }
